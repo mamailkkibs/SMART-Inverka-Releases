@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "ru.smart.inverka",
+  "versionName": "1.8",
+  "versionCode": 10,
+  "sha256": "f47376c6212074551866c4796c04e55d81ef0c5e27b0c7e07889cbd495b71808",
+  "sizeBytes": 472000,
+  "publishedAt": "2026-12-08",
+  "changelog": [
+    "Компактные карточки и ручной поиск",
+    "Контроль полноты импорта",
+    "Проверяемое обновление приложения"
+  ],
+  "apkUrl": "https://github.com/mamailkkibs/SMART-Inverka-Releases/releases/download/v1.8/SMART-Inverka.apk"
+}
