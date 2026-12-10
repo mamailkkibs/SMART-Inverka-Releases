@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "applicationId": "ru.smart.inverka",
-  "versionName": "1.8.1",
-  "versionCode": 11,
-  "sha256": "f962f41d3b897835ebb2080a418d9ae21053cc8ef2eee86a2b8c44fdf0774681",
-  "sizeBytes": 482616,
-  "publishedAt": "2026-12-08",
+  "versionName": "1.9",
+  "versionCode": 12,
+  "sha256": "344799d0303c50b514aa71e93fbfc73db4686cee08d6cf957b14a4e7c381a446",
+  "sizeBytes": 489370,
+  "publishedAt": "2026-12-10",
   "changelog": [
-    "Исправлен импорт многострочных карточек товаров",
-    "Проверка записи и полное восстановление резервных копий",
-    "Компактные карточки и новый регулятор витрин"
+    "Главная с иконками типов инвентаризации, инструкцией и учебными сессиями",
+    "Более лёгкие рабочие панели и компактная навигация",
+    "Раскрываемые строки итогов и обновлённые настройки"
   ],
-  "apkUrl": "https://github.com/mamailkkibs/SMART-Inverka-Releases/releases/download/v1.8.1/SMART-Inverka.apk"
+  "apkUrl": "https://github.com/mamailkkibs/SMART-Inverka-Releases/releases/download/v1.9/SMART-Inverka.apk"
 }
